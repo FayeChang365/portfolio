@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jane Doe — Writing</title>
+<meta name="description" content="Selected writing by Jane Doe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--accent:light-dark(#5e7a61,#9fb8a1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:18px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.45 "Familjen Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p,ol,ul{font:inherit;margin:0;padding:0}
+main{max-width:620px;margin:0 auto;padding:12vh 24px 15vh}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em;transition:color .15s}
+a:hover{color:var(--accent)}
+h1,.meta{color:var(--accent)}
+.photo{display:block;width:44px;height:44px;object-fit:cover;border-radius:50%;margin-bottom:1em}
+header p{margin-top:1.45em}
+.tabs{display:flex;flex-wrap:wrap;gap:0 1.4em;margin-top:3em}
+.tabs button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;min-height:44px}
+.tabs button:hover{color:var(--accent)}
+.tabs button[aria-selected=true]{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.tabs button:focus-visible{outline:1px solid var(--accent);outline-offset:4px}
+
+ol{list-style:none;margin-top:.8em}
+li+li{margin-top:2.2em}
+.meta{font-style:italic}
+.blurb{margin-top:.35em}
+footer{margin-top:5em}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="photo" src="photo.jpg" alt="Jane Doe" width="44" height="44">
+    <h1>Jane Doe</h1>
+    <p>Writer and researcher based in San Francisco. I write about technology, cities and the people caught between them.</p>
+    <p><a href="mailto:jane@example.com">jane@example.com</a>, <a href="https://twitter.com/janedoe">Twitter</a>, <a href="https://linkedin.com/in/janedoe">LinkedIn</a></p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="t-writing" data-tab="writing">Writing</button>
+    <button role="tab" id="t-editing" data-tab="editing">Editing</button>
+    <button role="tab" id="t-media" data-tab="media">Digital media</button>
+  </nav>
+  <ol id="list" role="tabpanel"></ol>
+
+  <footer>© 2026 Jane Doe</footer>
+</main>
+
+<script>
+{
+// Edit these lists. Order = display order. Sample entries below.
+const sample = "A placeholder blurb of roughly the length you'll use. It sets up what the piece is about, why it was written, and what a reader should expect going in. Two or three sentences usually carry it: one on the subject, one on the angle, and one on what made it worth writing. This one runs to about seventy words, which sits near the middle of the fifty-to-hundred range.";
+
+const writing = [
+  { title: "The quiet economics of the corner store", pub: "The Atlantic", year: 2026, url: "https://example.com/1", blurb: sample },
+  { title: "What the fog knows", pub: "Substack", year: 2026, url: "https://example.com/2", blurb: sample },
+  { title: "Notes on a city that keeps rebuilding itself", pub: "Wired", year: 2025, url: "https://example.com/3", blurb: sample },
+  { title: "Against the productivity stack", pub: "The Verge", year: 2025, url: "https://example.com/4", blurb: sample },
+  { title: "A field guide to late-night trains", pub: "The Guardian", year: 2025, url: "https://example.com/5", blurb: sample },
+  { title: "Title of piece six", pub: "Publication", year: 2025, url: "https://example.com/6", blurb: sample },
+  { title: "Title of piece seven", pub: "Publication", year: 2025, url: "https://example.com/7", blurb: sample },
+  { title: "Title of piece eight", pub: "Publication", year: 2024, url: "https://example.com/8", blurb: sample },
+  { title: "Title of piece nine", pub: "Publication", year: 2024, url: "https://example.com/9", blurb: sample },
+  { title: "Title of piece ten", pub: "Publication", year: 2024, url: "https://example.com/10", blurb: sample },
+  { title: "Title of piece eleven", pub: "Publication", year: 2024, url: "https://example.com/11", blurb: sample },
+  { title: "Title of piece twelve", pub: "Publication", year: 2024, url: "https://example.com/12", blurb: sample },
+  { title: "Title of piece thirteen", pub: "Publication", year: 2023, url: "https://example.com/13", blurb: sample },
+  { title: "Title of piece fourteen", pub: "Publication", year: 2023, url: "https://example.com/14", blurb: sample },
+  { title: "Title of piece fifteen", pub: "Publication", year: 2023, url: "https://example.com/15", blurb: sample },
+  { title: "Title of piece sixteen", pub: "Publication", year: 2023, url: "https://example.com/16", blurb: sample },
+  { title: "Title of piece seventeen", pub: "Publication", year: 2022, url: "https://example.com/17", blurb: sample },
+  { title: "Title of piece eighteen", pub: "Publication", year: 2022, url: "https://example.com/18", blurb: sample },
+  { title: "Title of piece nineteen", pub: "Publication", year: 2022, url: "https://example.com/19", blurb: sample },
+  { title: "Title of piece twenty", pub: "Publication", year: 2022, url: "https://example.com/20", blurb: sample },
+];
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const editing = [
+  { title: "Edited piece one", pub: "Publication", year: 2026, url: "https://example.com/e1", blurb: sample },
+  { title: "Edited piece two", pub: "Publication", year: 2025, url: "https://example.com/e2", blurb: sample },
+  { title: "Edited piece three", pub: "Publication", year: 2024, url: "https://example.com/e3", blurb: sample },
+];
+
+const media = [
+  { title: "Video or podcast one", pub: "YouTube", year: 2026, url: "https://example.com/m1", blurb: sample },
+  { title: "Video or podcast two", pub: "Spotify", year: 2025, url: "https://example.com/m2", blurb: sample },
+  { title: "Video or podcast three", pub: "Instagram", year: 2024, url: "https://example.com/m3", blurb: sample },
+];
+
+const lists = { writing, editing, media };
+const list = document.getElementById("list");
+const tabs = [...document.querySelectorAll(".tabs button")];
+
+const show = name => {
+  if (!lists[name]) name = "writing";
+  tabs.forEach(b => b.setAttribute("aria-selected", b.dataset.tab === name));
+  list.setAttribute("aria-labelledby", "t-" + name);
+  list.innerHTML = lists[name].map(p => `
+  <li>
+    <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+    <span class="meta">— ${esc([p.pub, p.year].filter(Boolean).join(", "))}</span>
+    ${p.blurb ? `<p class="blurb">${esc(p.blurb)}</p>` : ""}
+  </li>`).join("");
+};
+
+tabs.forEach(b => b.addEventListener("click", () => {
+  show(b.dataset.tab);
+  try { history.replaceState(null, "", "#" + b.dataset.tab); } catch (e) {}
+}));
+window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
