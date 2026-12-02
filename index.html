@@ -32,6 +32,13 @@ li+li{margin-top:2.2em}
 .meta{font-style:italic}
 .blurb{margin-top:.35em}
 footer{margin-top:5em}
+
+/* Wide screens: profile becomes a sticky left column; tabs move up beside it */
+@media (min-width:860px){
+main{max-width:1020px;display:grid;grid-template-columns:15rem minmax(0,1fr);column-gap:4.5rem;align-items:start}
+header{position:sticky;top:12vh}
+.tabs{margin-top:0}
+}
 </style>
 </head>
 <body>
@@ -43,14 +50,16 @@ footer{margin-top:5em}
     <p><a href="https://www.linkedin.com/in/faye-chang-362723275/">LinkedIn</a></p>
   </header>
 
-  <nav class="tabs" role="tablist">
-    <button role="tab" id="t-writing" data-tab="writing">Writing</button>
-    <button role="tab" id="t-editing" data-tab="editing">Editing</button>
-    <button role="tab" id="t-media" data-tab="media">Digital media</button>
-  </nav>
-  <ol id="list" role="tabpanel"></ol>
+  <div class="work">
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="t-writing" data-tab="writing">Writing</button>
+      <button role="tab" id="t-editing" data-tab="editing">Editing</button>
+      <button role="tab" id="t-media" data-tab="media">Digital media</button>
+    </nav>
+    <ol id="list" role="tabpanel"></ol>
 
-  <footer>© 2026 Faye Chang</footer>
+    <footer>© 2026 Faye Chang</footer>
+  </div>
 </main>
 
 <script>

@@ -10,6 +10,7 @@ Single static page. No build step, no framework, no dependencies. Open `index.ht
 ## Editing content
 
 - **Name**: appears in `<title>`, `<meta name="description">`, the `<h1>`, the photo `alt`, and the footer. Change all of them together.
+- **Layout**: on screens 860px and wider, `<header>` (photo, name, bio, contact) is a sticky left column and `.work` (tabs, list, footer) sits beside it, with the tabs level with the photo. Narrower screens stack them. Nothing marks the column as separate — no border, background or shadow; keep it that way.
 - **About / contact**: plain HTML inside `<header>`. Contact is a single comma-separated line of links.
 - **Lists**: three arrays in the script — `writing`, `editing`, `media` — one per tab. Each entry:
   ```js
