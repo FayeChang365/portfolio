@@ -20,7 +20,7 @@ Single static page. No build step, no framework, no dependencies. Open `index.ht
 
 ## Design rules — keep these
 
-- One font (Work Sans, from Google Fonts), **one font size everywhere** (18px root). Hierarchy comes from colour, italics, underline and spacing — never size or bold.
+- One font (Libre Franklin, from Google Fonts), **one font size everywhere** (18px root). Hierarchy comes from colour, italics, underline and spacing — never size or bold.
 - Two colours plus one accent: `--ink` on `--bg`, and `--accent` (muted sage green) used only for the name, publication/year, the active tab, link underlines and hover. Don't spread the accent further.
 - No grey text, no cards, borders, icons, or shadows.
 - Light and dark mode both work via `light-dark()`; check both after colour changes.
