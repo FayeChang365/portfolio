@@ -5,12 +5,12 @@ Single static page. No build step, no framework, no dependencies. Open `index.ht
 ## Files
 
 - `index.html` — the whole site: markup, CSS in `<style>`, content and rendering in `<script>` at the bottom.
-- `photo.jpg` — profile photo, shown as a 44px circle. Replace the file; keep the name (or update the `src`).
+- `photo.jpg` — profile photo, shown as a 144px square. Replace the file; keep the name (or update the `src`).
 
 ## Editing content
 
 - **Name**: appears in `<title>`, `<meta name="description">`, the `<h1>`, the photo `alt`, and the footer. Change all of them together.
-- **Layout**: on screens 860px and wider, `<header>` (photo, name, bio, contact) is a sticky left column and `.work` (tabs, list, footer) sits beside it, with the tabs level with the photo. Narrower screens stack them. Nothing marks the column as separate — no border, background or shadow; keep it that way.
+- **Layout**: on screens 860px and wider, `<header>` (photo, name, bio, contact) is a sticky left column and `.work` (tabs, list, footer) sits beside it, with the tabs level with the top of the photo. Narrower screens stack them. Nothing marks the column as separate — no border, background or shadow; keep it that way.
 - **About / contact**: plain HTML inside `<header>`. Contact is a single comma-separated line of links.
 - **Lists**: three arrays in the script — `writing`, `editing`, `media` — one per tab. Each entry:
   ```js
