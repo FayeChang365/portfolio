@@ -12,7 +12,8 @@
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--accent:light-dark(#5e7a61,#9fb8a1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{font-size:18px}
+html{font-size:18px;scrollbar-gutter:stable}
+@supports not (scrollbar-gutter:stable){html{overflow-y:scroll}}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.45 "Libre Franklin","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,p,ol,ul{font:inherit;margin:0;padding:0}
 main{max-width:620px;margin:0 auto;padding:12vh 24px 15vh}
