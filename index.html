@@ -7,13 +7,13 @@
 <meta name="description" content="Selected writing by Faye Chang.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<style>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--accent:light-dark(#5e7a61,#9fb8a1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{font-size:18px}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.45 "Familjen Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.45 "Work Sans","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,p,ol,ul{font:inherit;margin:0;padding:0}
 main{max-width:620px;margin:0 auto;padding:12vh 24px 15vh}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em;transition:color .15s}
@@ -84,15 +84,15 @@ const writing = [
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 const editing = [
-  { title: "Edited piece one", pub: "Publication", year: 2026, url: "https://example.com/e1", blurb: sample },
-  { title: "Edited piece two", pub: "Publication", year: 2025, url: "https://example.com/e2", blurb: sample },
-  { title: "Edited piece three", pub: "Publication", year: 2024, url: "https://example.com/e3", blurb: sample },
+  { title: "On Mid-Century Aesthetic Education", pub: "Folly Magazine", year: 2026, url: "https://www.follymagazine.org/articles/education", blurb: "Ensured historical and literary context around late 1960s educational reform in the UK came through clearly to an audience unfamiliar with the topic. Commissioned accompanying artwork." },
+  { title: "Oxford Fashion Gala's 'Metamorphosis' reflects on the beauty of change", pub: "Cherwell", year: 2025, url: "https://cherwell.org/2025/05/15/oxford-fashion-gala-2025/", blurb: "Arranged early access for reporter, and took in on-the-ground correspondence to ensure that the article could be published on the night of the event, providing accurate and speedy coverage of the event." },
+  { title: "Ever wondered about the man singing on Cornmarket Street? Meet Richard", pub: "Cherwell", year: 2025, url: "https://cherwell.org/2025/03/06/oxford-richard-cornmarket-interview/", blurb: "Worked with author to tighten format and flow of the article, utilising italicised quotes to structure the interview. Created corresponding social media post to highlight the article, which received over 10,000 likes." },
 ];
 
 const media = [
   { title: "New data centre in Macquarie Park adds to the North Shore's growing cluster", pub: "YouTube", year: 2026, url: "https://youtube.com/shorts/c2wt2y-uMyY?si=VPgljIwC0kJTTpDs", blurb: "Wrote, recorded, and edited video on the approval of Julius Avenue data centre. Identified emerging community rhetoric around the 'cumulative' effects of data centres, which could serve as a greater barrier to future data centre approvals in New South Wales." },
-  { title: "pocket melody 3: jazz ep.", pub: "Oxide Radio", year: 2026, url: "https://www.mixcloud.com/oxideradio_live/pocket-melody-3-26-february-2026/?utm_medium=share&utm_source=clipboard&utm_content=show&utm_term=MDg5YWNhNDJfMmRkNl80OWQxXzg0NWJfOWQ1ZTJmZjI2NThi", blurb: "Co-hosted radio show featuring global music spanning genres. Managed live recordings using studio software." },
-  { title: "Go, fourth? France likely to lose another PM", pub: "The Economist", year: 2025, url: "https://podcasts.apple.com/au/podcast/the-intelligence-from-the-economist/id1449631195?i=1000725500278", blurb: "Wrote outline, recorded, and helped edit third segment on listening to sped-up podcasts." },
+  { title: "pocket melody 3: jazz ep.", pub: "Oxide Radio", year: 2026, url: "https://www.mixcloud.com/oxideradio_live/pocket-melody-3-26-february-2026/?utm_medium=share&utm_source=clipboard&utm_content=show&utm_term=MDg5YWNhNDJfMmRkNl80OWQxXzg0NWJfOWQ1ZTJmZjI2NThi", blurb: "Co-hosted radio show featuring global music spanning genres. Curated setlists and managed live recordings using studio software." },
+  { title: "Go, fourth? France likely to lose another PM", pub: "The Economist", year: 2025, url: "https://podcasts.apple.com/au/podcast/the-intelligence-from-the-economist/id1449631195?i=1000725500278", blurb: "Wrote outline, recorded, and helped edit third segment on listening to sped-up podcasts. Worked in Riverside for recordings, and Adobe Audition for editing." },
 ];
 
 const lists = { writing, editing, media };
