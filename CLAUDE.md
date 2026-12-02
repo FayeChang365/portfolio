@@ -5,7 +5,7 @@ Single static page. No build step, no framework, no dependencies. Open `index.ht
 ## Files
 
 - `index.html` — the whole site: markup, CSS in `<style>`, content and rendering in `<script>` at the bottom.
-- `photo.jpg` — profile photo, shown as a 144px square. Replace the file; keep the name (or update the `src`).
+- `photo.jpg` — profile photo, shown as a 200px square, centred in the left column on wide screens. Replace the file; keep the name (or update the `src`).
 
 ## Editing content
 
